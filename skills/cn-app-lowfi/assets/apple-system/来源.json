@@ -1,0 +1,15 @@
+{
+  "official_index": "https://developer.apple.com/design/resources/",
+  "sketch_share": "https://www.sketch.com/s/04c24d8b-38fb-4afb-8836-36617e022f02",
+  "version": "0f954bd6-0ce0-4a91-a710-1c1a4265c5cc",
+  "file_sha256": "cf3f8449eda50ab7d6714eb5c3d9fb07b7be135ed7a3074e3daa4a59be12208a",
+  "components": {
+    "home-indicator.svg": "8509ceb6edb23341abfd539e44c6ad5127cde69b71c990adde679b71b8fb30e5",
+    "status-bar.svg": "0608b4c26b42411097ad7a4eb31c498dc946453d816721d65018d3349b7d2c35"
+  },
+  "note": "Apple official UI Kit exports for iOS prototype system areas; no keyboard runtime included.",
+  "component_ids": {
+    "status-bar.svg": "9D8DC984-6D41-47E7-BCFD-721D6D729D61",
+    "home-indicator.svg": "63A6264A-9705-42BE-A550-1EB0BFD9D966"
+  }
+}

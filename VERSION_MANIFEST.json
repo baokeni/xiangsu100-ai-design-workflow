@@ -1,0 +1,503 @@
+{
+  "package": "直接转稿简版",
+  "package_version": "0.4.1",
+  "date": "2026-10-30",
+  "main_stages": 6,
+  "modules": [
+    {
+      "stage": 1,
+      "skill": "design-course-navigator",
+      "base_version": "0.3",
+      "candidate_version": "0.3.2",
+      "entry": "skills/design-course-navigator/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/design-course-navigator/SKILL.md",
+          "bytes": 15481,
+          "sha256": "421aede99131fecbe959ae8001907e0642f08d410b6fe4e5b7de8d3577e1e7fb"
+        },
+        {
+          "path": "skills/design-course-navigator/agents/openai.yaml",
+          "bytes": 407,
+          "sha256": "fb54f5cb3c6139e334fdf53811e0af33aa9ecad2dc6ae1cc4bd84c035d9251f5"
+        },
+        {
+          "path": "skills/design-course-navigator/references/project-handoff.md",
+          "bytes": 4080,
+          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+        },
+        {
+          "path": "skills/design-course-navigator/references/开场与资料接收.md",
+          "bytes": 2261,
+          "sha256": "7ff4e491e93221273ef9d1277e0db7204d7d66d14bc2fae2b20af255179c1d2f"
+        },
+        {
+          "path": "skills/design-course-navigator/references/需求整理与交接.md",
+          "bytes": 4869,
+          "sha256": "4ac550031abf9f4113d174d723d0f819e6c30154f73ec6843bafb2a5465a9267"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "skill": "cn-app-lowfi",
+      "base_version": "2026.10.29",
+      "candidate_version": "2026.10.30交接修订",
+      "entry": "skills/cn-app-lowfi/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/cn-app-lowfi/SKILL.md",
+          "bytes": 7800,
+          "sha256": "9532aa491fb5c7e65116702eaad86d94d832bc5a878f0629eea6baf9aca8353c"
+        },
+        {
+          "path": "skills/cn-app-lowfi/agents/openai.yaml",
+          "bytes": 385,
+          "sha256": "7d2378d9490275fd8292eaae13942e241d3639b3854abb0ac55c2dac429e5e1f"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/apple-system/home-indicator.svg",
+          "bytes": 605,
+          "sha256": "8509ceb6edb23341abfd539e44c6ad5127cde69b71c990adde679b71b8fb30e5"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/apple-system/status-bar.svg",
+          "bytes": 7272,
+          "sha256": "0608b4c26b42411097ad7a4eb31c498dc946453d816721d65018d3349b7d2c35"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/apple-system/来源.json",
+          "bytes": 756,
+          "sha256": "ff9ed6b01f2eaabb7f22954f4a449afea7ad320d2f6a3109e56bed23924afc36"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/board.css",
+          "bytes": 1513,
+          "sha256": "837fb76994930e66398167a2cc38c6636b157a2ead33c81b85b4a404ca5492f1"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Airplane.svg",
+          "bytes": 381,
+          "sha256": "4ba1f319b80381be07b87623b3fb3a79aac013362735736463f8c06acfd39516"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Attention.svg",
+          "bytes": 807,
+          "sha256": "3466c6d1d0445234538c75892ad3dc2e689807e08bd9972b290b02d0b1fc5757"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Box.svg",
+          "bytes": 473,
+          "sha256": "6eeb4efc226981a28e136c50c5204ee31068227bb021dfc737f8e504db439637"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Cat.svg",
+          "bytes": 1232,
+          "sha256": "5e9ba159658bf562d8333e74ff54918acd44137a6fcb7d048ebbd77bf97837d8"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Certificate.svg",
+          "bytes": 1020,
+          "sha256": "605efcdd8c850db3a9e67cd5b3f77d39fcc2ffc952bcc231535999586f396102"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Check.svg",
+          "bytes": 225,
+          "sha256": "401ccb0abcc7987a5cefc3969d914546db634591c7fddeb52c8a6f625aef8bd2"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/CheckOne.svg",
+          "bytes": 609,
+          "sha256": "6ca3a1ee4411096c361a27e13d360371b43ac0b28cab4e6d648eea6c25225922"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Close.svg",
+          "bytes": 317,
+          "sha256": "0a963aa0c80aa88952b2bb51a2dc8d900f960d3f3c70cd04b92975bd22044ff7"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Delete.svg",
+          "bytes": 645,
+          "sha256": "1250b64122eb135ffa728f5398e2ce25731be871ea0fa14c0a7636b4f3b473ef"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Down.svg",
+          "bytes": 217,
+          "sha256": "9612e945ba9227812c21b9b4d3cf16bb7c6925bad762ff04469d1dff4d0bad48"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Edit.svg",
+          "bytes": 349,
+          "sha256": "b749d7feda6e431e5fbaddd2f3f9f3eb2e1d4f59b1c69d27366979b805a551a0"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/LICENSE",
+          "bytes": 11352,
+          "sha256": "81268f00802b1a9cffae4df43f78c3a0809845e03fef3da68f26ad2e4c49681e"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Left.svg",
+          "bytes": 217,
+          "sha256": "8353c684dcbfc5d4be41e377ca214a98d447eb351a5f522f1b75a1916896e34e"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/PhoneTelephone.svg",
+          "bytes": 778,
+          "sha256": "5b3e64ca6784f109115d7b146ca1422369400d88cd1668210750fa0594793721"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Right.svg",
+          "bytes": 217,
+          "sha256": "0c9768d653b609152d06780d8010ee14eac3bee90e0ebafd15c558619ec682a6"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Save.svg",
+          "bytes": 954,
+          "sha256": "3e3661782ddb5252d247a3335664ca09da8e0e65463ad61c1b00c0261d679039"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/iconpark/Up.svg",
+          "bytes": 217,
+          "sha256": "6a072c46eda2bcf37ccdcf462184313b1c8cce64f87010a7e3e534c45ba55c2c"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/jd-reference.png",
+          "bytes": 222450,
+          "sha256": "c749fee4e6eaf71cd8212a17c0591ff776d83be1c6cb6888962f919229329a45"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/mobile-lowfi.css",
+          "bytes": 7939,
+          "sha256": "1686f0cb61167a4f4f9ef7fd6bd97db603b753b2d195b88e886b492220884657"
+        },
+        {
+          "path": "skills/cn-app-lowfi/assets/style-reference.png",
+          "bytes": 615833,
+          "sha256": "955d9942c15bc6b8a1995911960e57b1f546304850362cd013c91c961bb24bb2"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/board-delivery.md",
+          "bytes": 3047,
+          "sha256": "1e9a96a4df38ac8d377fd99a5ab56a86bf56612a0e5574e59ce1253c2b74a7fd"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/drawing-and-interaction.md",
+          "bytes": 6175,
+          "sha256": "97ba42b2c06b3b35644276ad4da6538becbbf87d47eef778571f69fe59d8c4cc"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/flow-and-state.md",
+          "bytes": 4400,
+          "sha256": "c9f28dba9d4108667bd11fb7c7822cc8c6bd882a04fd81d7eae1f7a00cd86768"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/jd-reference-profile.md",
+          "bytes": 3135,
+          "sha256": "763e5b6c13f26a59b97ad61ff37c1c89b2f1d235cd13faf5dce66df8b3318f21"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/mobile-input-and-system-ui.md",
+          "bytes": 7717,
+          "sha256": "bf2fc9f9b463ee99feaabe7d6b31a8dca8921cb4f0a3f89d458e346d1e13f302"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/project-adaptation-and-first-use.md",
+          "bytes": 6966,
+          "sha256": "b0ec839ee6c32a0e56e56efa73542611dcbafbc0d6d7576925a32b78877b2a81"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/project-handoff.md",
+          "bytes": 4080,
+          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/sources.md",
+          "bytes": 6822,
+          "sha256": "6e495e37d5accfe211e63cec3d54aeda38b1363339fa7e0996e013af94f63895"
+        },
+        {
+          "path": "skills/cn-app-lowfi/references/visual-style.md",
+          "bytes": 5891,
+          "sha256": "fc6bd12522f19d2205c8ad22e197423a93b4dac1978c3453fb8dadebf1161421"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "skill": "design-highfi-generate",
+      "base_version": "0.5",
+      "candidate_version": "0.5.1",
+      "entry": "skills/design-highfi-generate/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/design-highfi-generate/SKILL.md",
+          "bytes": 7453,
+          "sha256": "c6ebe5fdc7dcc56f20b63a78da9cfc7b5cc55c27119db092722454dd93f64b6c"
+        },
+        {
+          "path": "skills/design-highfi-generate/agents/openai.yaml",
+          "bytes": 551,
+          "sha256": "dc665856007a994164d9769298cc2b8260200b7003eac757099b532808bedd0e"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/asset-generation.md",
+          "bytes": 2622,
+          "sha256": "c7e3fdb653cee12099eafd1fde41d6dade72f435e605e130b766cbdff5627196"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/handoff.md",
+          "bytes": 4770,
+          "sha256": "a4f1e4a077c07153c8d369bfbecc86c08259ff635909983abc98647e4985a313"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/html-generation.md",
+          "bytes": 5232,
+          "sha256": "0f4a6eff534d80021292ce2689c01a577c79a988cce5a09c080b67ebd3b66bdc"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/image-candidates.md",
+          "bytes": 3147,
+          "sha256": "700599a52e49b8cb84e710c51c7b14eb856c0f00f15417228679c7189e839290"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/input-routing.md",
+          "bytes": 3606,
+          "sha256": "a1c984d9e247330ecaa3acf8ff427e91d14df6dd4e9287136faeabce569f98db"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/project-handoff.md",
+          "bytes": 4080,
+          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/visual-direction.md",
+          "bytes": 3982,
+          "sha256": "91f3bb6cf5347423455183e8c8d21b666c2694c38bfff2a3160599e460c768e6"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "skill": "design-html-confirm",
+      "base_version": "0.2.0",
+      "candidate_version": "0.2.1",
+      "entry": "skills/design-html-confirm/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/design-html-confirm/SKILL.md",
+          "bytes": 7914,
+          "sha256": "e327385fc70c03ed5ee716189f95fe921bf09fedf8298642bc1076e1c2f3147f"
+        },
+        {
+          "path": "skills/design-html-confirm/agents/openai.yaml",
+          "bytes": 405,
+          "sha256": "dc13763d51c3840bb038214e06bcc7ba5f045e03031dff0d35e6d74041f3938a"
+        },
+        {
+          "path": "skills/design-html-confirm/references/check-and-handoff.md",
+          "bytes": 6179,
+          "sha256": "f1276ef7392021bfba02195513755c0f5272a4e1eccc73f21b45a5611f67ec67"
+        },
+        {
+          "path": "skills/design-html-confirm/references/project-handoff.md",
+          "bytes": 4080,
+          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "skill": "space-image2proto",
+      "base_version": "1.4.0",
+      "candidate_version": "1.4.0",
+      "entry": "skills/space-image2proto/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/space-image2proto/SKILL.md",
+          "bytes": 16648,
+          "sha256": "4514e682efd6f8667b8752c477d64aac9cc30b979d41c428d8f0533f04f94f4e"
+        },
+        {
+          "path": "skills/space-image2proto/agents/openai.yaml",
+          "bytes": 386,
+          "sha256": "02580b1f57147a338781a5b4b5ceadde5790f8c5ce28fb717ef77d1a7b84ae0d"
+        },
+        {
+          "path": "skills/space-image2proto/assets/comparison.html",
+          "bytes": 9525,
+          "sha256": "bfb59063f2ffbee20e73a5d5da784d1eb11e1a8c97176e038e31be1be01ab472"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/LICENSE",
+          "bytes": 11352,
+          "sha256": "81268f00802b1a9cffae4df43f78c3a0809845e03fef3da68f26ad2e4c49681e"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/SOURCE.json",
+          "bytes": 1608,
+          "sha256": "c3131788af7f379bb1dde532f03d1a57b9fe8f5f28677068c7f817a474d3a758"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/back.svg",
+          "bytes": 256,
+          "sha256": "f7c08e86bb252e860e4ba21f94e662a8be2b5d868e0630207dcb683c475b7e1e"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/close.svg",
+          "bytes": 356,
+          "sha256": "c00ae1060346624bd2f86ca52fbed61a23a08c2dace5635e79991c59f72e72fe"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/down.svg",
+          "bytes": 256,
+          "sha256": "2f73819abc2bab54893dc48b809b285c1ef02d7c23a4cfd581e9e839e014ff1d"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/location.svg",
+          "bytes": 526,
+          "sha256": "8f8be7637df0f1bfd8a213d156cbf45607c2db2a6e79fa3b917282d9409bf30d"
+        },
+        {
+          "path": "skills/space-image2proto/assets/iconpark/search.svg",
+          "bytes": 661,
+          "sha256": "466671285e612a24512a009ffd6d6be229b6ebf490eb73eb5db18603c16000f9"
+        },
+        {
+          "path": "skills/space-image2proto/references/acceptance.md",
+          "bytes": 8328,
+          "sha256": "c6a9aa797876e46433b072fd4eb28f05979ba35324ce31dd60cd98db7ec17c14"
+        },
+        {
+          "path": "skills/space-image2proto/references/asset-adoption.md",
+          "bytes": 8189,
+          "sha256": "951319b3d8469c3a11969ba22428e03ca8884714723613ba456e932be1596168"
+        },
+        {
+          "path": "skills/space-image2proto/references/case-boundaries.md",
+          "bytes": 4040,
+          "sha256": "79327be3f42cc3275b3aa6c109fa73aa3f0b31ce6e9e2d86b059132a3131db30"
+        },
+        {
+          "path": "skills/space-image2proto/references/comparison-delivery.md",
+          "bytes": 8179,
+          "sha256": "a3bee7443d80cd8e9195f6a87bf6507021740ab3ad841487c65db08018e17b0f"
+        },
+        {
+          "path": "skills/space-image2proto/references/visual-assets.md",
+          "bytes": 5323,
+          "sha256": "e6ae05f9e6e44c7548589da6ddb32e12e8d9463c303ae5d633210adbc4a5bdd0"
+        },
+        {
+          "path": "skills/space-image2proto/scripts/audit-page.js",
+          "bytes": 16274,
+          "sha256": "5876b3918f885591219b5c853c33fd208b4d26a8bf9ccc9a87e3dc081bbe15b6"
+        },
+        {
+          "path": "skills/space-image2proto/scripts/build-comparison.py",
+          "bytes": 14169,
+          "sha256": "bdcafcb2ab7581639cb13c6a3137a8a1143d74af4f5f60fd481add5c5b5234fe"
+        },
+        {
+          "path": "skills/space-image2proto/scripts/collect-asset-usage.js",
+          "bytes": 10369,
+          "sha256": "70ed677f535557031937d30cbe388e1ea74bdd82568a9141db2bbec575ef1e37"
+        },
+        {
+          "path": "skills/space-image2proto/scripts/measure-ui-mae.py",
+          "bytes": 6634,
+          "sha256": "ce342e5d7dd0b0da61920cd52bf0c9b901ad753ec71281af7c67003c58fe3210"
+        },
+        {
+          "path": "skills/space-image2proto/scripts/verify-assets.py",
+          "bytes": 17171,
+          "sha256": "77ec6a4e1409bb1dd1c96e138eaa5da692227f4ec688e60ee67bdf91e49a53d0"
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "skill": "figma-design-handoff",
+      "base_version": "0.3.2",
+      "candidate_version": "0.3.5",
+      "entry": "skills/figma-design-handoff/SKILL.md",
+      "modified_in_this_revision": true,
+      "files": [
+        {
+          "path": "skills/figma-design-handoff/SKILL.md",
+          "bytes": 3665,
+          "sha256": "a7d798f4cbaa23aaefda03d1d23756a5472952b63182c30880bee06b33426e93"
+        },
+        {
+          "path": "skills/figma-design-handoff/agents/openai.yaml",
+          "bytes": 437,
+          "sha256": "0d4366191e9dcdb459777adef094d373d94e2556463f7a968ec92964b4a91c95"
+        },
+        {
+          "path": "skills/figma-design-handoff/references/editability-checks.md",
+          "bytes": 2247,
+          "sha256": "b92e68ce330a69be126ec370eab992b29e1580b6e7ef23142e8e7f1006fe1eee"
+        },
+        {
+          "path": "skills/figma-design-handoff/references/handoff-record.md",
+          "bytes": 856,
+          "sha256": "5696b31ac15afde6a59d1be8cbf19fee47b9836f124c6509db5b050d12c44c50"
+        },
+        {
+          "path": "skills/figma-design-handoff/references/layout-choice.md",
+          "bytes": 1350,
+          "sha256": "b668e4d808755b85946015d33ca8a9d8cdf33ea0a5c0b82fd074caeb7cf300d0"
+        },
+        {
+          "path": "skills/figma-design-handoff/references/project-handoff.md",
+          "bytes": 805,
+          "sha256": "9472b89d4a596e050f09fa232668fd9a308e81438bc04daf88e0b87904210218"
+        },
+        {
+          "path": "skills/figma-design-handoff/references/tool-routing.md",
+          "bytes": 3583,
+          "sha256": "42ee18e52562671e354f28c90875255c0cc131851143b67b90f4b1aeee2d4646"
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "skill": "design-final-check",
+      "base_version": "0.2",
+      "candidate_version": "0.2.2",
+      "entry": "skills/design-final-check/SKILL.md",
+      "modified_in_this_revision": false,
+      "files": [
+        {
+          "path": "skills/design-final-check/SKILL.md",
+          "bytes": 7417,
+          "sha256": "7fe3ba7487e42fdded60bf94a6baa05c80c1337788651affd286b43eb378d4fa"
+        },
+        {
+          "path": "skills/design-final-check/agents/openai.yaml",
+          "bytes": 452,
+          "sha256": "87b7ece9caf5ec374f3dfbc586e17e01c3eab8517e98febeeedb4a13042c4f49"
+        },
+        {
+          "path": "skills/design-final-check/references/check-matrix.md",
+          "bytes": 5513,
+          "sha256": "7a7978c9bb515a1af8b8ca98457b9e125063814ad0a5d5f2717428d0dd076dad"
+        },
+        {
+          "path": "skills/design-final-check/references/project-handoff.md",
+          "bytes": 4080,
+          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+        },
+        {
+          "path": "skills/design-final-check/references/report-fields.md",
+          "bytes": 6453,
+          "sha256": "f906418f5050e5602c616a5f4bc03b988a92236683977ef8e43f76e309f8bc7c"
+        }
+      ]
+    }
+  ]
+}

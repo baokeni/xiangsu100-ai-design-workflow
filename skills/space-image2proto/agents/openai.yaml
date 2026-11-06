@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片转HTML"
+  short_description: "先问清图片直接取原图或重新生成，再统一还原HTML并交付并排与叠图对照"
+  default_prompt: "使用 $space-image2proto 把这张图片还原成可编辑HTML，继承已有决定；尚未明确时先问我哪些图片重新生成、哪些直接取原图，并交付并排及透明叠图对照。"

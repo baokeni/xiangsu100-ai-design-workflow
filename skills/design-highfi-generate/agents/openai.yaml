@@ -1,0 +1,4 @@
+interface:
+  display_name: "高保真生成"
+  short_description: "识别HTML或图片输入，分析原App与参考，确认方向后生成整页、局部UI或素材并交接"
+  default_prompt: "使用 $design-highfi-generate 继承当前任务，识别HTML或图片低保真及整页/局部范围，选择适用方法。先核实App、引导参考图并分析形色质字构与品牌继承，输出方向总结，取得我的确认后生成；保留原始输入、指令、结果与检查，整理下一Skill可用的高保真生成交接文档。"

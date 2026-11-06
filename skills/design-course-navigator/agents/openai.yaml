@@ -1,0 +1,4 @@
+interface:
+  display_name: "先讲清需求"
+  short_description: "接收已有资料，集中澄清关键缺口，按四组整理需求并交接详细操作流程"
+  default_prompt: "使用 $design-course-navigator 读取现有资料和初步想法，先核对理解，再集中澄清关键缺口；核心清楚后按四组整理需求文档与必要的用户操作流程图，本轮先不生成页面。"

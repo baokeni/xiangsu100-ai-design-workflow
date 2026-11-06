@@ -1,0 +1,35 @@
+{
+  "library": "IconPark",
+  "publisher": "ByteDance",
+  "theme": "outline",
+  "license": "Apache-2.0",
+  "officialRepository": "https://github.com/bytedance/IconPark",
+  "githubCommit": "bed2e8d1e451ffc66cbc4def3ba54fcc1f318d9e",
+  "package": {
+    "name": "@icon-park/svg",
+    "version": "1.4.2",
+    "registryMetadataUrl": "https://registry.npmjs.org/@icon-park/svg/1.4.2",
+    "tarballUrl": "https://registry.npmjs.org/@icon-park/svg/-/svg-1.4.2.tgz",
+    "sha1": "12838a2549ec8cfc3389089ad335da632bb6285f",
+    "integrity": "sha512-1X0DA+1e0R0liYvw+Nb2BQmF1oEo/wS3o/JYkQYifPJXCGYij2vN9sJf/NNhbzDsJWTg4W2bbzZjJvC7Q4w4oQ==",
+    "integrityVerified": true,
+    "tarballSha256": "fbd548c2d6c3830a56828c9cf09787d61ce2a74a4f398919059e111de17c504b"
+  },
+  "exportOptions": {
+    "theme": "outline",
+    "size": 48,
+    "fill": "currentColor",
+    "strokeWidth": 4,
+    "strokeLinecap": "round",
+    "strokeLinejoin": "round"
+  },
+  "boundary": "Pinned official resource snapshot; not a claim of latest version. SVG paths unchanged; colors and dimensions may be styled in output.",
+  "files": {
+    "LICENSE": "81268f00802b1a9cffae4df43f78c3a0809845e03fef3da68f26ad2e4c49681e",
+    "back.svg": "f7c08e86bb252e860e4ba21f94e662a8be2b5d868e0630207dcb683c475b7e1e",
+    "close.svg": "c00ae1060346624bd2f86ca52fbed61a23a08c2dace5635e79991c59f72e72fe",
+    "down.svg": "2f73819abc2bab54893dc48b809b285c1ef02d7c23a4cfd581e9e839e014ff1d",
+    "location.svg": "8f8be7637df0f1bfd8a213d156cbf45607c2db2a6e79fa3b917282d9409bf30d",
+    "search.svg": "466671285e612a24512a009ffd6d6be229b6ebf490eb73eb5db18603c16000f9"
+  }
+}
