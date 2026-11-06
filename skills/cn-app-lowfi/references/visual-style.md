@@ -20,7 +20,7 @@
 
 ## 图标与系统区域
 
-业务图标无项目指定时默认同一套IconPark outline，有指定时沿用项目资产；同一页保持描边、端点与视觉尺寸一致，不混用汉字方块、Unicode箭头、emoji和手画小图标。默认iPhone的Apple状态栏与Home指示条属于系统区域，直接复用官方组件，不从业务图标库拼信号/电池；详见[手机规则](mobile-input-and-system-ui.md)。
+业务图标统一接入字节IconPark outline，用户明确指定其他项目资产时沿用；同一页保持描边、端点与视觉尺寸一致，不混用汉字方块、Unicode箭头、emoji和手画小图标。默认iPhone的Apple状态栏与Home指示条属于系统区域，必须实际引用官方组件，不从业务图标库拼信号/电池；资源随HTML携带，跨屏与弹层检查加载、比例及层级；详见[手机规则](mobile-input-and-system-ui.md)。
 
 ## 字体与密度
 

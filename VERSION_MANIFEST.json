@@ -1,7 +1,7 @@
 {
-  "package": "直接转稿简版",
-  "package_version": "0.4.1",
-  "date": "2026-10-30",
+  "package": "低保真系统组件与交接整合版",
+  "package_version": "0.4.2",
+  "date": "2026-11-06",
   "main_stages": 6,
   "modules": [
     {
@@ -42,15 +42,15 @@
     {
       "stage": 2,
       "skill": "cn-app-lowfi",
-      "base_version": "2026.10.29",
-      "candidate_version": "2026.10.30交接修订",
+      "base_version": "2026.10.30交接修订",
+      "candidate_version": "2026.11.06系统组件与交接整合",
       "entry": "skills/cn-app-lowfi/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/cn-app-lowfi/SKILL.md",
-          "bytes": 7800,
-          "sha256": "9532aa491fb5c7e65116702eaad86d94d832bc5a878f0629eea6baf9aca8353c"
+          "bytes": 8368,
+          "sha256": "e4586869bed0d9787c5e1257180d0de631d08019bc1677395454690d38641760"
         },
         {
           "path": "skills/cn-app-lowfi/agents/openai.yaml",
@@ -199,13 +199,13 @@
         },
         {
           "path": "skills/cn-app-lowfi/references/mobile-input-and-system-ui.md",
-          "bytes": 7717,
-          "sha256": "bf2fc9f9b463ee99feaabe7d6b31a8dca8921cb4f0a3f89d458e346d1e13f302"
+          "bytes": 9552,
+          "sha256": "9d7cf4058525208fb7462f2b71ee47fb81dbe87731962f8267e9ef2ce59badeb"
         },
         {
           "path": "skills/cn-app-lowfi/references/project-adaptation-and-first-use.md",
-          "bytes": 6966,
-          "sha256": "b0ec839ee6c32a0e56e56efa73542611dcbafbc0d6d7576925a32b78877b2a81"
+          "bytes": 7060,
+          "sha256": "ebce1a3081a3af78bee549c7a047dd6dd30124d5c780748d16d5789cceece147"
         },
         {
           "path": "skills/cn-app-lowfi/references/project-handoff.md",
@@ -214,13 +214,13 @@
         },
         {
           "path": "skills/cn-app-lowfi/references/sources.md",
-          "bytes": 6822,
-          "sha256": "6e495e37d5accfe211e63cec3d54aeda38b1363339fa7e0996e013af94f63895"
+          "bytes": 7317,
+          "sha256": "790dd0a83a41e9cc520b4fdefd8711296d0c2691e2813b9fd3b217e444824293"
         },
         {
           "path": "skills/cn-app-lowfi/references/visual-style.md",
-          "bytes": 5891,
-          "sha256": "fc6bd12522f19d2205c8ad22e197423a93b4dac1978c3453fb8dadebf1161421"
+          "bytes": 5967,
+          "sha256": "a673df012e9f4736e2804e66cbc23b0881cc02703d0013e9753298da800910a8"
         }
       ]
     },
@@ -425,7 +425,7 @@
       "base_version": "0.3.2",
       "candidate_version": "0.3.5",
       "entry": "skills/figma-design-handoff/SKILL.md",
-      "modified_in_this_revision": true,
+      "modified_in_this_revision": false,
       "files": [
         {
           "path": "skills/figma-design-handoff/SKILL.md",
@@ -499,5 +499,6 @@
         }
       ]
     }
-  ]
+  ],
+  "based_on_package_version": "0.4.1"
 }

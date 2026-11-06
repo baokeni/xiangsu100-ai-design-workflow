@@ -1,6 +1,6 @@
-# AI辅助设计课程｜六步Skill包
+# xiangsu100-ai-design-workflow
 
-这是2026-10-30的直接转稿简版v0.4.1。第5步采用：**已有HTML → 官方网页捕获 → 保留捕获生成的Figma原生层 → 展示 → 有具体偏差再局部修正**。使用`generate_figma_design`及其返回的官方SDK捕获网页，不另写Figma构建代码重建页面、组件或变量。默认保持源布局，不主动加Auto Layout。当前整包版本为 v0.4.1。
+这是2026-11-06的课程整合版v0.4.2。第5步采用：**已有HTML → 官方网页捕获 → 保留捕获生成的Figma原生层 → 展示 → 有具体偏差再局部修正**。使用`generate_figma_design`及其返回的官方SDK捕获网页，不另写Figma构建代码重建页面、组件或变量。默认保持源布局，不主动加Auto Layout。当前整包版本为 v0.4.2。
 
 按项目当前进度选择需要的环节，已有材料和确认继续沿用：
 
@@ -13,11 +13,13 @@
 | 5. Figma转稿精修 | [figma-design-handoff](skills/figma-design-handoff/SKILL.md) | 官方捕获生成的原生Design层、链接与预览，按具体偏差局部精修 |
 | 6. 最终校验 | [design-final-check](skills/design-final-check/SKILL.md) | 旧问题闭环、任务走查、残余问题/证据缺口与回流安排 |
 
+本次合并低保真的Apple官方系统组件与IconPark实际接入规则，保留已有阶段交接、关键决策与过程记录。
+
 第1步已经包含课程导航和输入确认。第4步需要将图片还原成HTML时，可按需使用[space-image2proto](skills/space-image2proto/SKILL.md)；它是还原方法，不增加主线步骤。已有确认HTML可直接进入第5步，不需要先做额外检测或补齐过程报告。
 
 ## 下载与使用
 
-[下载完整 Skill 包 v0.4.1](downloads/课程设计六步Skill包-v0.4.1.zip?raw=true)，解压后保留完整目录。也可通过 GitHub 页面 Code → Download ZIP 下载仓库。
+[下载完整 Skill 包 v0.4.2](https://github.com/baokeni/xiangsu100-ai-design-workflow/raw/refs/heads/main/downloads/课程设计六步Skill包-v0.4.2.zip)，解压后保留完整目录。也可通过 GitHub 页面 Code → Download ZIP 下载仓库。
 
 ## 从这里开始
 
