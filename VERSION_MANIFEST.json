@@ -1,61 +1,76 @@
 {
-  "package": "低保真系统组件与交接整合版",
-  "package_version": "0.4.2",
-  "date": "2026-11-06",
+  "package": "课程设计六步 · 学生逐步确认版",
+  "package_version": "0.4.8",
+  "date": "2026-12-23",
   "main_stages": 6,
   "modules": [
     {
       "stage": 1,
       "skill": "design-course-navigator",
-      "base_version": "0.3",
-      "candidate_version": "0.3.2",
+      "base_version": "0.3.4 · 课程确认校验",
+      "candidate_version": "0.3.4 · 课程确认校验 · 返稿交接与求助门禁",
       "entry": "skills/design-course-navigator/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/design-course-navigator/SKILL.md",
-          "bytes": 15481,
-          "sha256": "421aede99131fecbe959ae8001907e0642f08d410b6fe4e5b7de8d3577e1e7fb"
+          "bytes": 19657,
+          "sha256": "0105fd60a998781782f36c165187ea01237c67f0558b0a5f44e7e1bf2de4666f"
         },
         {
           "path": "skills/design-course-navigator/agents/openai.yaml",
-          "bytes": 407,
-          "sha256": "fb54f5cb3c6139e334fdf53811e0af33aa9ecad2dc6ae1cc4bd84c035d9251f5"
+          "bytes": 432,
+          "sha256": "fc6e04dda914a0bec8eed70fa778e1f11d4119037680ef628494fab38aa1a309"
+        },
+        {
+          "path": "skills/design-course-navigator/references/course-gate.md",
+          "bytes": 5139,
+          "sha256": "5594813738bc99c7da7fa71e163881eb3999c3f24f823ea2ee3fdf572523a905"
         },
         {
           "path": "skills/design-course-navigator/references/project-handoff.md",
-          "bytes": 4080,
-          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+          "bytes": 4431,
+          "sha256": "e376478c77464a19d43b9f0206ce4e2cd76b48dfcebc88f7d63d622384446444"
         },
         {
           "path": "skills/design-course-navigator/references/开场与资料接收.md",
-          "bytes": 2261,
-          "sha256": "7ff4e491e93221273ef9d1277e0db7204d7d66d14bc2fae2b20af255179c1d2f"
+          "bytes": 2621,
+          "sha256": "d0717cb558bd480c94b4d740c748282002417052ecb53dd4f90b31c419ad07c7"
         },
         {
           "path": "skills/design-course-navigator/references/需求整理与交接.md",
           "bytes": 4869,
           "sha256": "4ac550031abf9f4113d174d723d0f819e6c30154f73ec6843bafb2a5465a9267"
+        },
+        {
+          "path": "skills/design-course-navigator/scripts/course_gate.py",
+          "bytes": 6360,
+          "sha256": "80b4a669a1aa328c6f3603dea4c44a425924ecdc5b7761b0d0958fc84a109a5f"
+        },
+        {
+          "path": "skills/design-course-navigator/scripts/verify_release.py",
+          "bytes": 905,
+          "sha256": "405999a236bada33368485c9fd6bd9fe1971036ed0b8a7769d48490a0ac8cb70"
         }
       ]
     },
     {
       "stage": 2,
       "skill": "cn-app-lowfi",
-      "base_version": "2026.10.30交接修订",
-      "candidate_version": "2026.11.06系统组件与交接整合",
+      "base_version": "2026.11.06系统组件与交接整合 · 课程确认校验",
+      "candidate_version": "2026.11.06系统组件与交接整合 · 课程确认校验 · Figma 手调返稿",
       "entry": "skills/cn-app-lowfi/SKILL.md",
       "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/cn-app-lowfi/SKILL.md",
-          "bytes": 8368,
-          "sha256": "e4586869bed0d9787c5e1257180d0de631d08019bc1677395454690d38641760"
+          "bytes": 11414,
+          "sha256": "5427f8709f20afe0d8384763040f0c253366e8d549f958b443245c060f252c8b"
         },
         {
           "path": "skills/cn-app-lowfi/agents/openai.yaml",
-          "bytes": 385,
-          "sha256": "7d2378d9490275fd8292eaae13942e241d3639b3854abb0ac55c2dac429e5e1f"
+          "bytes": 479,
+          "sha256": "1d6b59b11257c163c64ea94e7bedc64f34cde994497986e502556235992a9802"
         },
         {
           "path": "skills/cn-app-lowfi/assets/apple-system/home-indicator.svg",
@@ -204,13 +219,13 @@
         },
         {
           "path": "skills/cn-app-lowfi/references/project-adaptation-and-first-use.md",
-          "bytes": 7060,
-          "sha256": "ebce1a3081a3af78bee549c7a047dd6dd30124d5c780748d16d5789cceece147"
+          "bytes": 7989,
+          "sha256": "f4c68035fbf3a656ece071cab84b73e18360714d9984f2517c9091ca36c4b266"
         },
         {
           "path": "skills/cn-app-lowfi/references/project-handoff.md",
-          "bytes": 4080,
-          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+          "bytes": 4431,
+          "sha256": "e376478c77464a19d43b9f0206ce4e2cd76b48dfcebc88f7d63d622384446444"
         },
         {
           "path": "skills/cn-app-lowfi/references/sources.md",
@@ -227,30 +242,30 @@
     {
       "stage": 3,
       "skill": "design-highfi-generate",
-      "base_version": "0.5",
-      "candidate_version": "0.5.1",
+      "base_version": "0.5.1 · 课程确认校验",
+      "candidate_version": "0.5.1 · 课程确认校验 · A/B/C 选路与暂停 · 局部批注、跨页复查与品牌 IP",
       "entry": "skills/design-highfi-generate/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/design-highfi-generate/SKILL.md",
-          "bytes": 7453,
-          "sha256": "c6ebe5fdc7dcc56f20b63a78da9cfc7b5cc55c27119db092722454dd93f64b6c"
+          "bytes": 14267,
+          "sha256": "32e33b44fa0875380ff712d4d9d326ed1b220bd47945e5546e2fa58f169dde6d"
         },
         {
           "path": "skills/design-highfi-generate/agents/openai.yaml",
-          "bytes": 551,
-          "sha256": "dc665856007a994164d9769298cc2b8260200b7003eac757099b532808bedd0e"
+          "bytes": 787,
+          "sha256": "3af39298026222ef80cdfa5d74fcb3c253137b0010f837febdc5e60364b2c3aa"
         },
         {
           "path": "skills/design-highfi-generate/references/asset-generation.md",
-          "bytes": 2622,
-          "sha256": "c7e3fdb653cee12099eafd1fde41d6dade72f435e605e130b766cbdff5627196"
+          "bytes": 3024,
+          "sha256": "697a50aae65d0a4a1ba466ef4d975093ce6120f9458a4e617aa2e48258e45d0e"
         },
         {
           "path": "skills/design-highfi-generate/references/handoff.md",
-          "bytes": 4770,
-          "sha256": "a4f1e4a077c07153c8d369bfbecc86c08259ff635909983abc98647e4985a313"
+          "bytes": 5056,
+          "sha256": "d5a4c0e3cad1b69f2278d76a88f50163ee339e52097cd9c1f1b228427d657685"
         },
         {
           "path": "skills/design-highfi-generate/references/html-generation.md",
@@ -264,33 +279,38 @@
         },
         {
           "path": "skills/design-highfi-generate/references/input-routing.md",
-          "bytes": 3606,
-          "sha256": "a1c984d9e247330ecaa3acf8ff427e91d14df6dd4e9287136faeabce569f98db"
+          "bytes": 5537,
+          "sha256": "eae47802004377a9b885de1c2b84f92f08745e12efd644ffc5529283b42e7255"
+        },
+        {
+          "path": "skills/design-highfi-generate/references/pre-delivery.md",
+          "bytes": 5115,
+          "sha256": "d77cb76a451e22473b73f8a452bac0d497a626bbff67440ef63ebbd7a239e404"
         },
         {
           "path": "skills/design-highfi-generate/references/project-handoff.md",
-          "bytes": 4080,
-          "sha256": "d0f350becf8b4e7605d4559565b26360af7ab0d73e86f25a40c2cc601b641134"
+          "bytes": 4431,
+          "sha256": "e376478c77464a19d43b9f0206ce4e2cd76b48dfcebc88f7d63d622384446444"
         },
         {
           "path": "skills/design-highfi-generate/references/visual-direction.md",
-          "bytes": 3982,
-          "sha256": "91f3bb6cf5347423455183e8c8d21b666c2694c38bfff2a3160599e460c768e6"
+          "bytes": 4022,
+          "sha256": "3d531d31c8ec11131ea345ef3001b6986afddb83c55a6f99bc44d4ef28068507"
         }
       ]
     },
     {
       "stage": 4,
       "skill": "design-html-confirm",
-      "base_version": "0.2.0",
-      "candidate_version": "0.2.1",
+      "base_version": "0.2.1 · 课程确认校验",
+      "candidate_version": "0.2.1 · 课程确认校验",
       "entry": "skills/design-html-confirm/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/design-html-confirm/SKILL.md",
-          "bytes": 7914,
-          "sha256": "e327385fc70c03ed5ee716189f95fe921bf09fedf8298642bc1076e1c2f3147f"
+          "bytes": 10420,
+          "sha256": "fb80140e72a64ebc80ed852e9de1e48cacf76acaa98098cdced2edfe3c05c232"
         },
         {
           "path": "skills/design-html-confirm/agents/openai.yaml",
@@ -312,15 +332,15 @@
     {
       "stage": 4,
       "skill": "space-image2proto",
-      "base_version": "1.4.0",
-      "candidate_version": "1.4.0",
+      "base_version": "1.4.0 · 课程确认校验",
+      "candidate_version": "1.4.0 · 课程确认校验",
       "entry": "skills/space-image2proto/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/space-image2proto/SKILL.md",
-          "bytes": 16648,
-          "sha256": "4514e682efd6f8667b8752c477d64aac9cc30b979d41c428d8f0533f04f94f4e"
+          "bytes": 16978,
+          "sha256": "4a3dfeadada44fcbfad887c18b6c1a1aa382163b2e12822fd491b8ec56ed1c66"
         },
         {
           "path": "skills/space-image2proto/agents/openai.yaml",
@@ -388,9 +408,14 @@
           "sha256": "a3bee7443d80cd8e9195f6a87bf6507021740ab3ad841487c65db08018e17b0f"
         },
         {
+          "path": "skills/space-image2proto/references/icon-reconstruction.md",
+          "bytes": 3335,
+          "sha256": "2dc53d1c0ecce734a3f1a134380c0fd0a8c0168833ea09a470307adb93b09885"
+        },
+        {
           "path": "skills/space-image2proto/references/visual-assets.md",
-          "bytes": 5323,
-          "sha256": "e6ae05f9e6e44c7548589da6ddb32e12e8d9463c303ae5d633210adbc4a5bdd0"
+          "bytes": 5380,
+          "sha256": "7fcfd72287c46aac537cdc9e259c8bbc74d9459feea834f2e3fcf93325b39fa3"
         },
         {
           "path": "skills/space-image2proto/scripts/audit-page.js",
@@ -422,15 +447,15 @@
     {
       "stage": 5,
       "skill": "figma-design-handoff",
-      "base_version": "0.3.2",
-      "candidate_version": "0.3.5",
+      "base_version": "0.3.5 · 课程确认校验",
+      "candidate_version": "0.3.5 · 课程确认校验",
       "entry": "skills/figma-design-handoff/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/figma-design-handoff/SKILL.md",
-          "bytes": 3665,
-          "sha256": "a7d798f4cbaa23aaefda03d1d23756a5472952b63182c30880bee06b33426e93"
+          "bytes": 5942,
+          "sha256": "2a58a4451fb3fb345a58ec35dca9fb6bfb5f9661afe405e33c1adfe4d91f2bba"
         },
         {
           "path": "skills/figma-design-handoff/agents/openai.yaml",
@@ -467,15 +492,15 @@
     {
       "stage": 6,
       "skill": "design-final-check",
-      "base_version": "0.2",
-      "candidate_version": "0.2.2",
+      "base_version": "0.2.2 · 课程确认校验",
+      "candidate_version": "0.2.2 · 课程确认校验",
       "entry": "skills/design-final-check/SKILL.md",
-      "modified_in_this_revision": false,
+      "modified_in_this_revision": true,
       "files": [
         {
           "path": "skills/design-final-check/SKILL.md",
-          "bytes": 7417,
-          "sha256": "7fe3ba7487e42fdded60bf94a6baa05c80c1337788651affd286b43eb378d4fa"
+          "bytes": 10009,
+          "sha256": "8c1017ac4db2994a3ca4a7b57b8e5c8e68f79c73d8824b48574205200204f288"
         },
         {
           "path": "skills/design-final-check/agents/openai.yaml",
@@ -500,5 +525,6 @@
       ]
     }
   ],
-  "based_on_package_version": "0.4.1"
+  "based_on_package_version": "0.4.7",
+  "release_status": "released"
 }

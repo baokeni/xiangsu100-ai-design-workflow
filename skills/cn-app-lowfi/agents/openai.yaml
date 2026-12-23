@@ -1,4 +1,4 @@
 interface:
   display_name: "国内 App 灰阶低保真"
   short_description: "优先继承项目规范，按手机体验生成可适配的灰阶低保真与交互流程"
-  default_prompt: "使用 $cn-app-lowfi，优先沿用我提供的App规范、结构与交互，按手机使用过程生成灰阶低保真；默认样式按需适配，给出可操作入口和实际检查范围。"
+  default_prompt: "使用 $cn-app-lowfi，优先沿用我提供的App规范、结构与交互，按真实业务文案和区块层级生成灰阶低保真，1–2 轮修改无效时转 Figma 手调，按返还画板只查漏项状态；默认样式按需适配，给出可操作入口和实际检查范围。"
