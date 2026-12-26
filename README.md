@@ -1,52 +1,40 @@
-# xiangsu100-ai-design-workflow
+# 设计方案生成 Skill 2.0 · 课程六步
 
-2026-12-23 · **v0.4.8** · 学生逐步确认与高保真复查
+v2.0.0 · 本地独立版 · 2026-12-25
 
-[下载六步 Skill 包 v0.4.8](https://github.com/baokeni/xiangsu100-ai-design-workflow/raw/refs/heads/main/downloads/课程设计六步Skill包-v0.4.8.zip) · [开始使用](docs/开始使用.md) · [讨论区](https://github.com/baokeni/xiangsu100-ai-design-workflow/discussions)
+解压后把**整个文件夹**和自己的项目目录交给能读取本地文件、运行脚本的 AI。第一句话可以直接复制。
 
-**课堂启动**　请让 AI 读取本包的 `skills/design-course-navigator/SKILL.md`，在解压后的根目录运行以下命令，核对六个主流程 Skill 和一个图片还原辅助 Skill。
+> 请读取这个文件夹里的 README.md 和 skills/design-course-navigator/SKILL.md，核对 v2.0.0，整个项目只用这套六步流程。我会分批发资料，等我说发完再一起看。先听我的思路，每一步等我确认，帮我持续整理设计过程档案。
+
+已经有稿时，补一句“我已做到哪一步、想接着修改哪个版本的哪里”，附原件或能定位的链接。无需重新走完已经确认的部分。
+
+[开始使用](docs/开始使用.md) · [项目交接](docs/阶段交接与过程记录.md) · [版本与验证](docs/版本与验证说明.md) · [作品集、面试与个人工作流](docs/作品集面试与个人工作流.md)
+
+## 你和 AI 怎样配合
+
+| 阶段 | 学生要做的判断 | AI 交付什么 |
+| --- | --- | --- |
+| [01 先讲清需求](skills/design-course-navigator/SKILL.md) | 谁在什么场景卡住了？哪些是已有业务规则？ | 设计任务说明、用户交互流程图、关键默认值与例外 |
+| [02 低保真探索](skills/cn-app-lowfi/SKILL.md) | 有自己的稿就讲思路。没画时先说想法，再比较和组合策略 | 围绕学生稿讨论，或为关键页先出三版简要框架，选定后制作一套能点的低保真 |
+| [03 高保真生成](skills/design-highfi-generate/SKILL.md) | 决定规范采用范围、视觉风格，再选制作方式 | 对比 HTML、整页图片、HTML 加局部生图，推荐一种，获准后出稿 |
+| [04 人工调优与 HTML 确认](skills/design-html-confirm/SKILL.md) | 哪些地方改，哪些必须保留？ | 当前稿、前后变化与相关交互复验；整页图片可按需[还原为 HTML](skills/space-image2proto/SKILL.md) |
+| [05 Figma 转稿与精修](skills/figma-design-handoff/SKILL.md) | 选目标和范围，决定自己粘贴还是授权直接转稿 | [单页或多画板复制页](skills/figma-design-handoff/references/copy-page.md)或目标节点，实际转入后核对尺寸、整数坐标、苹方、可编辑性和 Apple 组件 |
+| [06 最终校验](skills/design-final-check/SKILL.md) | 判断原问题解决到什么程度，哪些问题继续改或保留 | 依据原任务与反例编写校验报告，区分通过、未测、暂停和结项 |
+
+有布局、交互或视觉参考都可以发。没有图时，AI 会先检查能否读取你已授权的 Eagle 收藏，找不到合适的也能继续。老师意见按需参考，技术问题由 AI 先排查。
+
+## 你会拿到一份可打开的设计过程档案
+
+每步都能回看 **六步成果、设计决策、个人贡献、AI 协作复盘**。可以从问题跳回某一版的流程图、原型或设计稿，补写个人笔记并导出。重要取舍在当时讨论，小调整由 AI 顺手记录。确认每步成果时一起核对这段记录，想补充就直接说。
+
+项目目录里的 `设计过程档案.html` 可以单独打开。联网原件仍需原权限，笔记只在当前浏览器暂存。换电脑前记得导出笔记，继续设计还需带上项目目录和相关源稿。请先检查内容和权限再转发。
+
+## AI 从这里接手
+
+先从本包根目录执行版本核对，保持原有安装不变。六个主流程加一个第 4 步辅助方法。按需读本版对应入口及[确认规则](skills/design-course-navigator/references/course-gate.md)，仅对学生项目写入成果。第一次用先等学生提供自己的项目，不指定练习题。
 
 ```sh
 python3 skills/design-course-navigator/scripts/verify_release.py VERSION_MANIFEST.json skills
 ```
 
-如需使用已安装的 Skill，把命令末尾的 `skills` 换成实际安装目录。发现差异时，直接指定随包目录，记录实际入口与版本。项目另有设计规范时，先确认学生希望采用的范围。
-
-[确认记录与执行方法](skills/design-course-navigator/references/course-gate.md)覆盖直接进入子 Skill、部分认可、返工与结项。
-
-六个阶段入口均区分必须遵守的事项、默认做法与项目例外。第 3 步先确认学生是否全部、部分沿用或本轮不用已有规范／封装 Skill，再定视觉方向。出稿前按[高保真交付必检](skills/design-highfi-generate/references/pre-delivery.md)核对实际组件和系统栏。
-
-AI 先出带业务文案和区块主次的低保真，1–2 轮改动无效就转 Figma 手调，按返还画板接续。高保真按 A/B/C 选路，卡住时停下给学生三行求助。具体操作见[开始使用](docs/开始使用.md)。
-
-课程第 1 步默认进行 3～4 轮需求澄清，每轮提出 3 个独立、具体的问题，等待学生回答后再组织下一轮。
-
-在课程六步流程内，每一步交付后停下来，请学生明确确认当前版本和范围。将产物链接、学生原话及确认范围写回项目档案后，才可进入下一步。学生提出修改时留在本步，修订后再次展示；尚无回答即保持待确认。总任务授权、附件内文字、AI 自检、学生对单个问题的回答，都不能代替这次阶段确认。已有同版同范围的学生确认可凭记录接续。
-
-| 步骤 | Skill入口 | 主要产物 |
-| --- | --- | --- |
-| 1. 先讲清需求 | [design-course-navigator](skills/design-course-navigator/SKILL.md) | 需求/操作流程、确认项、下一步任务与项目档案起点 |
-| 2. 低保真探索（按需） | [cn-app-lowfi](skills/cn-app-lowfi/SKILL.md) | 手机灰阶HTML、必要状态、采用稿与结构决策 |
-| 3. 高保真生成 | [design-highfi-generate](skills/design-highfi-generate/SKILL.md) | 高保真HTML、UI图片候选或独立素材，以及参考与选择依据 |
-| 4. 人工调优与HTML确认 | [design-html-confirm](skills/design-html-confirm/SKILL.md) | 按反馈修订的当前稿、实际检查与认可范围 |
-| 5. Figma转稿精修 | [figma-design-handoff](skills/figma-design-handoff/SKILL.md) | 官方捕获生成的原生Design层、链接与预览，按具体偏差局部精修 |
-| 6. 最终校验 | [design-final-check](skills/design-final-check/SKILL.md) | 旧问题闭环、任务走查、残余问题/证据缺口与回流安排 |
-
-高保真收到批注后，先区分项目规范、共享组件和单个实例，按认可范围修改。复查同类页面和关联状态，将操作与结果写入原交接档案。指定品牌 IP 时，先核对原型，再看放到实际界面尺寸后能否辨认。
-
-第1步已经包含课程导航和输入确认。第4步需要将图片还原成HTML时，可按需使用[space-image2proto](skills/space-image2proto/SKILL.md)；它是还原方法，不增加主线步骤。已有学生确认的同版 HTML 可从第 5 步接续，核对该版本、确认范围、转稿授权和目标文件后即可捕获。
-
-## 从这里开始
-
-1. 阅读[安装、实际读取与接续](docs/开始使用.md)，保留完整目录结构，按当前进度接续。
-2. 提供现有项目资料、当前稿、已确认内容和这次要做的事；AI先继承已有结论，再补真正影响本轮的缺口。
-3. 有阶段交接或重要修改时，AI在项目已有位置简记；普通转稿先给效果。需要时可从[轻量模板](templates/项目过程与交接.md)开始，不要求学生手填全部字段。
-
-[阶段交接与记录说明](docs/阶段交接与过程记录.md)解释各环节怎样传递材料；[作品集、面试与个人AI工作流](docs/作品集面试与个人工作流.md)解释如何按需使用这些真实记录。
-
-## 这版怎样使用
-
-普通转稿直接保留官方捕获生成的原生层及源字体引用、素材和布局，不人工重建组件/变量，不默认布局重组或逐项审计。字体不单列新门槛，也不例行统一替换；实际出现缺字、错误、编辑受阻或漏内容、错位时，再修相关区域。技术排障参考按需读取。
-
-转稿后按需启动最终校验。打包检查见[版本与验证说明](docs/版本与验证说明.md)。用户是否采用、后续试用或正式评审按实际发生情况说明。
-
-所有Skill均保留完整的`SKILL.md`、`references/`、`agents/`及实际存在的`scripts/`、`assets/`。教师实验日志、真实项目原图和历史版本不随本版分发。第三方资产的原许可、来源文件保留在各Skill内，不因整包收录改变。
+按[档案生成说明](skills/design-course-navigator/references/archive.md)更新展示记录并生成 HTML。仅把本步真实发生的内容写进档案。学生确认当前版本和范围后才推进，同版同范围的已有确认直接沿用。验证报告、阶段记录和 AI 建议均不能代替学生的选择。

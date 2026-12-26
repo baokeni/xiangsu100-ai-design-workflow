@@ -1,4 +1,4 @@
 interface:
   display_name: "最终校验"
-  short_description: "检查精修后Figma的旧问题闭环，模拟完整用户任务，记录残余问题与验证边界"
-  default_prompt: "使用 $design-final-check 校验人工精修后的 Figma：对照旧问题与依据核对解决情况，再按已有用户场景走完整任务，保存逐步证据、残余问题与优化建议，并区分静态推演、实际原型操作及真实效果验证。"
+  short_description: "对照早期决定和用户任务检查 Figma，复验遗留问题，交回报告与过程档案"
+  default_prompt: "使用 $design-final-check 核对确认范围内的 Figma 成稿，沿原任务和反例检查，标明证据和待验证项，给我校验报告和设计过程档案，等我决定是否结项。"

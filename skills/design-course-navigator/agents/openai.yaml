@@ -1,4 +1,4 @@
 interface:
-  display_name: "先讲清需求"
-  short_description: "接收已有资料，集中澄清关键缺口，按四组整理需求并交接详细操作流程"
-  default_prompt: "使用 $design-course-navigator 读取现有资料和初步想法，先核对理解，再进行 3～4 轮需求澄清，每轮 3 个问题。依据真实回答整理设计任务说明和交互流程图，展示两项交付并等待学生确认。"
+  display_name: "先讲清需求 · 设计方案生成 2.0"
+  short_description: "从学生的项目和想法开始，澄清规则，交接六步并生成设计过程档案"
+  default_prompt: "使用 $design-course-navigator 等我发完资料，先听我的想法，确认关键业务规则，展示任务说明和用户交互流程图。逐步等我确认，持续更新 HTML 设计过程档案。"

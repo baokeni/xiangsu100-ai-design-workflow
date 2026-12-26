@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- design-course-journal v2 -->
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' blob:; img-src data: blob:; media-src data: blob:; font-src data:; frame-src 'self' blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>设计过程档案</title><style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="logo"><i aria-hidden="true"></i>设计过程档案</div>
+<nav aria-label="档案视图"><button>六步成果</button><button>设计决策</button><button>个人贡献</button><button>AI 协作复盘</button></nav>
+<button id="export">导出笔记 ↓</button></div></header>
+<main class="wrap">
+<section class="hero"><div><h1 id="title"></h1><p id="intro"></p><small id="scope"></small></div><div id="stats"></div></section>
+<div id="warnings"></div>
+<div id="content" tabindex="-1"></div>
+<footer>阶段状态来自项目记录，原件与本次核验结果请分别查看。外链需要联网和原访问权限。</footer>
+</main>
+<dialog aria-labelledby="modalTitle">
+<div class="toolbar"><h2 id="modalTitle"></h2><button id="zoom">放大</button><button id="save">下载原件</button><button id="close">关闭 ×</button></div>
+<div id="viewer"></div></dialog>
+<div id="toast" role="status"></div>
+<script type="application/json" id="record">@@DATA@@</script>
+<script>@@APP@@</script>
+</body></html>

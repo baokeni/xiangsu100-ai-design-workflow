@@ -1,7 +1,7 @@
 interface:
   display_name: "人工调优与HTML确认"
-  short_description: "引导学生反复修改已有图片与HTML，按影响检查并整理可交付材料"
-  default_prompt: "使用 $design-html-confirm 继承已明确的要求，引导我反复探索和修改当前图片或HTML，按影响范围检查，并在需要时整理当前HTML交付材料。"
+  short_description: "按选定稿和反馈定向修改，复查改动影响，保留前后稿并确认交接范围"
+  default_prompt: "使用 $design-html-confirm 根据我的反馈调整选定稿，保留未涉及的设计，展示前后变化和实际检查结果，等我确认这版 HTML 和转稿范围。"
 
 policy:
   allow_implicit_invocation: true

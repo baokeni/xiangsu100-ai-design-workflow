@@ -1,6 +1,6 @@
 interface:
   display_name: "Figma转稿与精修"
-  short_description: "用官方网页捕获将已有HTML直接生成可编辑Design，保留图层并展示结果"
-  default_prompt: "使用 $figma-design-handoff 通过官方网页捕获，把已有HTML直接生成Figma可编辑图层，保留捕获结果，给我链接和预览，只修具体转换偏差，不重建页面或设计系统。"
+  short_description: "按确认稿直接转入 Figma 或单页多板一键复制，核对尺寸、苹方与可编辑性"
+  default_prompt: "使用 $figma-design-handoff 按已确认范围转稿，给我指定的复制页或 Figma 节点和预览，区分复制内容与实贴核验。"
 policy:
   allow_implicit_invocation: true
